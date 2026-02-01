@@ -18,3 +18,23 @@ The system is robust, demo-safe, and fully offline-capable using a locally hoste
 - LLM: Ollama
 - HTTP client: Requests
 - State Management: In-memory
+
+## Setup Instructions:
+
+### Install Dependencies
+```
+Bash
+pip install fastapi uvicorn requests
+```
+### Install & Run Ollama
+```
+Bash
+ollama pull "your ollama model"
+```
+
+### Start Backend Server
+```
+Bash
+uvicorn main:app --reload
+
+```
